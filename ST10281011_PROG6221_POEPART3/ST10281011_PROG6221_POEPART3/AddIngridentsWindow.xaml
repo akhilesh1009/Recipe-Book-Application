@@ -1,0 +1,78 @@
+﻿<!--ST10281011 Akhilesh Parshotam-->
+    
+<Window x:Class="ST10281011_PROG6221_POEPART3.AddIngridentsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ST10281011_PROG6221_POEPART3"
+        mc:Ignorable="d"
+        Title="AddIngridents" Height="570" Width="800"
+        Background="#b3b3b3">
+    
+    <Grid>
+        <StackPanel>
+            <TextBlock HorizontalAlignment="Center" Margin="17" >
+                    <Run Text="Enter Ingredient Details" FontSize="23" FontFamily="Arial" Foreground="Black"/>
+            </TextBlock>
+
+
+            <StackPanel Orientation="Horizontal" Margin="45,10,45,15">
+                <TextBlock Text="Ingredient Name:" FontSize="19" FontFamily="Arial" VerticalAlignment="Center" />
+                <Border BorderBrush="Black" BorderThickness="2" Margin="20,10">
+                    <TextBox x:Name="txtIngredientName" FontSize="19"  Height="29" Width="200" />
+                </Border>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="45,10,45,15">
+                <TextBlock Text="Quantity:" FontSize="19" FontFamily="Arial" VerticalAlignment="Center" />
+                <Border BorderBrush="Black" BorderThickness="2" Margin="20,10">
+                    <TextBox x:Name="txtQuantity"  FontSize="19"  Height="29" Width="60" />
+                </Border>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="45,10,45,15">
+                <TextBlock Text="Unit:" FontSize="19" FontFamily="Arial" VerticalAlignment="Center" />
+                <Border BorderBrush="Black" BorderThickness="2" Margin="20,10">
+                    <ComboBox x:Name="cbUnit" FontSize="19" Width="150" Height="30">
+                        <ComboBoxItem Content="Teaspoon(s)"/>
+                        <ComboBoxItem Content="Tablespoons(s)"/>
+                        <ComboBoxItem Content="Cup(s)"/>
+                        <ComboBoxItem Content="Mililiters"/>
+                    </ComboBox>
+                </Border>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="45,10,45,15">
+                <TextBlock Text="Food Group:" FontSize="19" FontFamily="Arial" VerticalAlignment="Center" />
+                <Border BorderBrush="Black" BorderThickness="2" Margin="20,10">
+                    <ComboBox x:Name="cbFoodGroup" FontSize="19" Width="190" Height="30">
+                      
+                        <ComboBoxItem Content="Carbohydrates" />
+                        <ComboBoxItem Content="Fruits" />
+                        <ComboBoxItem Content="Vegetables" />
+                        <ComboBoxItem Content="Protein" />
+                        <ComboBoxItem Content="Dairy" />
+                        <ComboBoxItem Content="Fats and Oils"/>
+                    </ComboBox>
+                </Border>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="45,10,45,15">
+                <TextBlock Text="Calories:" FontSize="19" FontFamily="Arial" VerticalAlignment="Center" />
+                <Border BorderBrush="Black" BorderThickness="2" Margin="20,10">
+                    <TextBox x:Name="txtCalories"  FontSize="19"  Height="29" Width="60" />
+                </Border>
+            </StackPanel>
+
+
+            <Border BorderBrush="Black" BorderThickness="0,2,0,0" Margin="45,5"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="45,15,45,15">
+                <Button Content="Cancel"  Margin="45,8,20,8" Click="BtnCancel_Click" FontSize="17" Width="140" Height="36" Background="#ff7d66" BorderBrush="Black" BorderThickness="2" Padding="3,3,3,3"/>
+                <Button Content="Add Ingredient" Margin="45,8,20,8" Click="BtnAddIngredient_Click" FontSize="17" Width="140" Height="36" Background="#ff7d66" BorderBrush="Black" BorderThickness="2" Padding="3,3,3,3" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
+<!--ST10281011 Akhilesh Parshotam-->

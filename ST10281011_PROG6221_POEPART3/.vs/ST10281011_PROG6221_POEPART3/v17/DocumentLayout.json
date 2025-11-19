@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog6221_poepart3\\st10281011_prog6221_poepart3\\addstepswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|solutionrelative:st10281011_prog6221_poepart3\\addstepswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog6221_poepart3\\st10281011_prog6221_poepart3\\searchrecipewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|solutionrelative:st10281011_prog6221_poepart3\\searchrecipewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog6221_poepart3\\st10281011_prog6221_poepart3\\displayrecipewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|solutionrelative:st10281011_prog6221_poepart3\\displayrecipewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog6221_poepart3\\st10281011_prog6221_poepart3\\addingridentswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|solutionrelative:st10281011_prog6221_poepart3\\addingridentswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog6221_poepart3\\st10281011_prog6221_poepart3\\addrecipewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|solutionrelative:st10281011_prog6221_poepart3\\addrecipewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog6221_poepart3\\st10281011_prog6221_poepart3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427031B8-7A8A-4447-B619-722F53735E48}|ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3.csproj|solutionrelative:st10281011_prog6221_poepart3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 293,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SearchRecipeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\SearchRecipeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG6221_POEPART3\\SearchRecipeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\SearchRecipeWindow.xaml.cs",
+              "RelativeToolTip": "ST10281011_PROG6221_POEPART3\\SearchRecipeWindow.xaml.cs",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAAAJsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T20:50:54.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DisplayRecipeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\DisplayRecipeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG6221_POEPART3\\DisplayRecipeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\DisplayRecipeWindow.xaml.cs",
+              "RelativeToolTip": "ST10281011_PROG6221_POEPART3\\DisplayRecipeWindow.xaml.cs",
+              "ViewState": "AQIAAJsAAAAAAAAAAAAuwK8AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T20:50:52.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddStepsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\AddStepsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG6221_POEPART3\\AddStepsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\AddStepsWindow.xaml.cs",
+              "RelativeToolTip": "ST10281011_PROG6221_POEPART3\\AddStepsWindow.xaml.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAcwF0AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T20:49:49.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddIngridentsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\AddIngridentsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG6221_POEPART3\\AddIngridentsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\AddIngridentsWindow.xaml.cs",
+              "RelativeToolTip": "ST10281011_PROG6221_POEPART3\\AddIngridentsWindow.xaml.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAAE0AAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T20:49:01.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddRecipeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\AddRecipeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG6221_POEPART3\\AddRecipeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\AddRecipeWindow.xaml.cs",
+              "RelativeToolTip": "ST10281011_PROG6221_POEPART3\\AddRecipeWindow.xaml.cs",
+              "ViewState": "AQIAAGkAAAAAAAAAAAAAAIgAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T20:47:07.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG6221_POEPART3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG6221_POEPART3\\ST10281011_PROG6221_POEPART3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ST10281011_PROG6221_POEPART3\\MainWindow.xaml.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAswDMAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T20:45:53.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
