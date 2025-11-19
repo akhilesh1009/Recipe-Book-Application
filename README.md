@@ -19,25 +19,13 @@
 7. **Run the Application**: Execute the application by clicking the green arrow.
 8. **Follow On-screen Instructions**: Once the application is running, follow the on-screen menu instructions to interact with the recipe management system.
 
-## FeedBack
-![Img1](Images/feedbackone.PNG)
-![Img1](Images/feedbacktwo.PNG)
-![Img1](Images/feedbackthree.PNG)
 
-After careful review, I found that no specific feedback was given regarding the implementation of features or the overall functionality of my recipe management application. This indicates that my assignment either met or exceeded the requirements. This consistency suggests that my application already aligns well with the project's objectives and requirements.
-
-## GitHub Link
-
-- https://github.com/VCSTDN/prog6221-poe-ST10281011-AKhi.git
 
 ## YouTube Video Link
 
 - https://youtu.be/ADo8GVnJ2C4
 
-## Commit History
-
-![Img1](Images/CommitHistory.PNG)
 
 ## Author of Application
 
-- ST10281011 Akhilesh Parshotam
+- Akhilesh Parshotam
